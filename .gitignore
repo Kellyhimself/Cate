@@ -53,3 +53,5 @@ backend/.vscode/
 .idea/
 .vscode/
 backend/tr-cate-firebase-adminsdk-*.json
+release.jks
+keytool
