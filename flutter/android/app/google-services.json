@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "796253330739",
+    "project_id": "tr-cate",
+    "storage_bucket": "tr-cate.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:796253330739:android:2ecda002a86105b53b3246",
+        "android_client_info": {
+          "package_name": "com.cate.academy"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAwELeg47mKWuvI_92rNNR3VNyrBGvzLgs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,55 @@
+# Root
+.DS_Store
+Thumbs.db
+.env
+.env.*
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.venv/
+venv/
+
+# Node / Web
+node_modules/
+
+# Flutter / Dart
+flutter/.dart_tool/
+flutter/.flutter-plugins
+flutter/.flutter-plugins-dependencies
+flutter/.packages
+flutter/build/
+flutter/ios/Pods/
+flutter/ios/.symlinks/
+flutter/ios/Flutter/Flutter.framework
+flutter/ios/Flutter/Flutter.podspec
+flutter/macos/Flutter/ephemeral/
+flutter/linux/flutter/ephemeral/
+flutter/windows/flutter/ephemeral/
+flutter/web/.dart_tool/
+flutter/.idea/
+flutter/android/.gradle/
+flutter/android/app/debug/
+flutter/android/app/profile/
+flutter/android/app/release/
+
+# Backend
+backend/.env
+backend/.env.*
+backend/instance/
+backend/migrations/
+backend/.pytest_cache/
+backend/.ruff_cache/
+backend/.coverage
+backend/htmlcov/
+backend/dist/
+backend/build/
+backend/__pycache__/
+backend/.vscode/
+
+# IDEs
+.idea/
+.vscode/
+backend/tr-cate-firebase-adminsdk-*.json

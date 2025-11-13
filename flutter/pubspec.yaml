@@ -1,0 +1,46 @@
+name: tr_cate_ecd_academy
+version: 0.1.0+1
+description: Kenyan ECD digital school app.
+publish_to: none
+
+environment:
+  sdk: ">=3.2.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: any
+  firebase_core: any
+  firebase_auth: any
+  cloud_firestore: any
+  firebase_storage: any
+  http: any
+  flutter_dotenv: any
+  intl: ^0.20.2
+  flutter_localizations:
+    sdk: flutter
+  provider: any
+  url_launcher: any
+  cached_network_image: any
+  video_player: any
+  chewie: any
+  shared_preferences: any
+  path_provider: any
+  dio: any
+  file_picker: any
+  video_thumbnail: any
+  flutter_secure_storage: any
+  crypto: any
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: any
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/icons/
+    - assets/images/
+    - assets/videos/
+    - .env
